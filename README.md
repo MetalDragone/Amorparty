@@ -12,4 +12,4 @@ https://metaldragone.github.io/Amorparty/
 
 - 글꼴: Paperlogy
 - 지도 경계: ISTAT / openpolis (CC BY 4.0), Natural Earth
-- 풍경 이미지: AI 제작
+- 우표 그림과 제목 글자: 직접 제작한 벡터 그림
